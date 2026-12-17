@@ -23,7 +23,7 @@ Method:
 Pro tip: a teaspoon of butter or sesame oil at the end, off the heat,
 makes tinned tomatoes taste planned. Frozen peas? Toss in a handful
 with the rice — no extra pan, instant colour.
-Eat straight from the pan. Wash one pan. Sleep like a champion."""
+Eat from the pan. Wash one pan. Sleep well."""
 
 
 def main() -> None:
